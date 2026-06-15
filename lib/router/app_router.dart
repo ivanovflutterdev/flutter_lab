@@ -7,6 +7,7 @@ import 'package:flutter_lab/lesson_18/homework_cubit/homework_cubit_screen.dart'
 import 'package:flutter_lab/lesson_18/state_management_base_screen.dart';
 import 'package:flutter_lab/lesson_19/screens/rate_app_screen.dart';
 import 'package:flutter_lab/lesson_21/explicit_animations_screen.dart';
+import 'package:flutter_lab/lesson_25/rest_api/silpo_cheque_screen.dart';
 import 'package:flutter_lab/main.dart';
 import 'package:go_router/go_router.dart';
 
@@ -54,6 +55,11 @@ final router = GoRouter(
           name: 'errorHandling',
           path: 'error-handling',
           builder: (context, state) => UserProfileHomeworkScreen(),
+        ),
+        GoRoute(
+          name: 'restApi',
+          path: 'rest-api',
+          builder: (context, state) => SilpoChequeScreen(),
         ),
       ],
     ),
