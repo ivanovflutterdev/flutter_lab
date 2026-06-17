@@ -84,6 +84,11 @@ class HomeScreen extends StatelessWidget {
               title: 'Lesson 22 - Error handling',
               onTap: () => context.goNamed('errorHandling'),
             ),
+            SizedBox(height: 12),
+            FeatureCard(
+              title: 'Lesson 25 - REST API',
+              onTap: () => context.goNamed('restApi'),
+            ),
           ],
         ),
       ),
